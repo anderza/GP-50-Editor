@@ -2,7 +2,7 @@
 
 GP‑50 Editor — независимый редактор пресетов для гитарного процессора **Valeton GP‑50** под Windows x64. Он читает банк с подключённого процессора и позволяет менять звук в активном пресете, сохраняя результат в памяти GP‑50.
 
-**[Скачать установщик 1.20.0 для Windows x64](releases/GP-50-Editor-Setup-1.20.0-x64.exe?raw=true)** · **[Руководство на русском (.doc)](docs/GP-50-Editor-1.12-Guide-RU.doc?raw=true)**
+**[Скачать установщик 1.20.0 для Windows x64](https://github.com/anderza/GP-50-Editor/releases/download/v1.20.0/GP-50-Editor-Setup-1.20.0-x64.exe)** · **[Руководство на русском (.doc)](docs/GP-50-Editor-1.12-Guide-RU.doc?raw=true)**
 
 Руководство подготовлено для версии 1.12.0. В сборке 1.20.0 выбор ячейки NAM находится прямо в окне загрузки.
 
@@ -38,4 +38,4 @@ GP‑50 Editor — независимый редактор пресетов дл
 
 ## Исходный код и лицензия
 
-[Исходный код версии 1.20.0 и инструкция по сборке](releases/GP-50-Editor-Source-1.20.0.zip?raw=true) · [GPL‑3.0](LICENSE) · [Сторонние компоненты](THIRD-PARTY.txt)
+[Исходный код версии 1.20.0 и инструкция по сборке](https://github.com/anderza/GP-50-Editor/releases/download/v1.20.0/GP-50-Editor-Source-1.20.0.zip) · [GPL‑3.0](LICENSE) · [Сторонние компоненты](THIRD-PARTY.txt)
